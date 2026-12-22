@@ -1,0 +1,12 @@
+{
+  "name": "mutator-cloudflare-vitest-repro",
+  "main": "src/worker.ts",
+  "compatibility_date": "2026-07-05",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "repro-db",
+      "database_id": "00000000-0000-0000-0000-000000000000"
+    }
+  ]
+}

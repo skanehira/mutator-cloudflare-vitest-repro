@@ -1,0 +1,17 @@
+{
+  "name": "mutator-cloudflare-vitest-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prepare": "node scripts/generate-modules.mjs",
+    "generate": "node scripts/generate-modules.mjs",
+    "test": "vitest run -c vitest.workers.config.ts",
+    "mutate": "node node_modules/@mizchi/mutator/dist/cli.js --runner vitest --config vitest.workers.config.ts --include src/example.ts --no-typecheck -j 4",
+    "mutate:j2": "node node_modules/@mizchi/mutator/dist/cli.js --runner vitest --config vitest.workers.config.ts --include src/example.ts --no-typecheck -j 2"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-plugin": "1.4.8",
+    "@mizchi/mutator": "0.5.12",
+    "vitest": "5.1.0"
+  }
+}
